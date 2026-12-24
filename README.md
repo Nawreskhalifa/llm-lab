@@ -35,3 +35,4 @@ Entraîner votre propre assistant sur vos données, dans Google Colab : [![Ouvri
 | `finetune/` | Données, entraînement LoRA, fusion, conversion GGUF, création du modèle Ollama, évaluation | 6, 7, guide local |
 | `finetune/fine_tuning_colab.ipynb` | Le même entraînement en notebook, pour Google Colab, sur les données de l'étudiant | 6 |
 | `docs/` | Guides et schéma d'ensemble | |
+Le projet permet de basculer directement entre deux versions du modèle.
